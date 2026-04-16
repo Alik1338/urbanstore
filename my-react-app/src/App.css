@@ -1,0 +1,249 @@
+/* 🔥 GOOGLE FONT (добавь в index.html) */
+/* <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet"> */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Montserrat",sans-serif;
+}
+
+html,body,#root{
+  height:100%;
+  width:100%;
+  overflow-x:hidden;
+}
+
+/* 🔥 HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:100;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+}
+
+.header .logo{
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.header nav button{
+  margin-left:25px;
+  background:transparent;
+  color:white;
+  border:none;
+  font-size:16px;
+  cursor:pointer;
+  position:relative;
+  transition:0.3s;
+}
+
+.header nav button::after{
+  content:"";
+  position:absolute;
+  bottom:-5px;
+  left:0;
+  width:0%;
+  height:2px;
+  background:white;
+  transition:0.3s;
+}
+
+.header nav button:hover::after,
+.header nav button.active::after{
+  width:100%;
+}
+
+/* 🔥 MAIN (исправление перекрытия) */
+.main-content{
+  min-height:100vh;
+  width:100%;
+  padding-top:120px; /* 🔥 ВОТ ГЛАВНОЕ ИСПРАВЛЕНИЕ */
+  background:#0a0a0a;
+  color:white;
+}
+
+/* 🔥 HERO FULLSCREEN */
+.hero{
+  height:100vh;
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url("https://i.pinimg.com/originals/a1/38/0f/a1380fa14f62ef4a0ce0b6e83cc02e06.png")
+    no-repeat center/cover;
+}
+
+.hero h2{
+  font-size:64px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  opacity:0.8;
+  margin-bottom:30px;
+  max-width:600px;
+}
+
+.hero button{
+  padding:14px 28px;
+  font-size:16px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:black;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  transform:scale(1.05);
+  background:#ddd;
+}
+
+/* 🔥 CATALOG */
+.catalog{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:40px;
+  width:100%;
+  max-width:1400px;
+  margin:0 auto;
+  padding:40px;
+}
+
+.product-card{
+  background:#111;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.product-card:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+.product-card img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+}
+
+.product-card h3{
+  margin-top:10px;
+  font-size:18px;
+}
+
+.product-card p{
+  opacity:0.7;
+}
+
+.product-card button{
+  margin-top:10px;
+  padding:10px 14px;
+  border:none;
+  background:white;
+  color:black;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.product-card button:hover{
+  background:#ddd;
+}
+
+/* 🔥 CART */
+.cart-section{
+  max-width:600px;
+  margin:0 auto;
+  padding:20px;
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  padding:12px 0;
+  border-bottom:1px solid #333;
+}
+
+.checkout-form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-top:15px;
+}
+
+.checkout-form input{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  background:#111;
+  color:white;
+}
+
+.checkout-form button{
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:black;
+  cursor:pointer;
+}
+
+.confirmation{
+  margin-top:15px;
+  background:#00c853;
+  padding:12px;
+  border-radius:10px;
+  text-align:center;
+}
+
+/* 🔥 ABOUT */
+.about{
+  max-width:700px;
+  margin:0 auto;
+  text-align:center;
+  padding:40px;
+}
+
+/* 🔥 CONTACT */
+.contact{
+  max-width:700px;
+  margin:0 auto;
+  text-align:center;
+  padding:40px;
+}
+
+.social-icons{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin:25px 0;
+}
+
+.social-icons img{
+  width:45px;
+  height:45px;
+  transition:0.3s;
+  filter:brightness(0.8);
+}
+
+.social-icons img:hover{
+  transform:scale(1.2);
+  filter:brightness(1.2);
+}
